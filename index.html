@@ -115,10 +115,11 @@
       .site-nav::after { display: none; }
     }
 
-    /* 特效本体：响应式尺寸，避免小屏横向溢出（layout.md） */
+    /* 特效本体：必须保持固定像素尺寸，自定义元素初始化时才不会失效 */
     liquid-glass {
-      width: min(640px, calc(100vw - 32px)) !important;
-      height: min(260px, 44vh) !important;
+      width: 640px !important;
+      height: 260px !important;
+      max-width: none;
     }
   </style>
 </head>
